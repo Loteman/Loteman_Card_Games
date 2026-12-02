@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
 
+# Markdown guide for LLM readers: https://cardgames.loteman.com/llms.txt
+# Markdown site map with every rules page: https://cardgames.loteman.com/sitemap.md
+
 Sitemap: https://cardgames.loteman.com/sitemap.xml
